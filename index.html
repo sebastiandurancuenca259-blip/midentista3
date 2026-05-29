@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi dentista - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <a href="index.html">
+                        <i class="fas fa-tooth"></i>
+                        <h1>Mi dentista</h1>
+                    </a>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="tratamientos.html">Tratamientos</a></li>
+                    <li><a href="precios.html">Precios</a></li>
+                    <li><a href="horarios.html">Horarios</a></li>
+                    <li><a href="reserva.html">Reserva Cita</a></li>
+                    <!-- Botón para cerrar sesión si el usuario está en el index -->
+                    <li><a href="#" id="btnLogout" style="color: #e76f51;"><i class="fas fa-sign-out-alt"></i> Salir</a></li>
+                </ul>
+                <div class="menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Tu sonrisa es nuestra prioridad</h2>
+                <p>Profesionales especializados en cuidar tu salud dental con los más altos estándares de calidad</p>
+                <div class="hero-buttons">
+                    <a href="reserva.html" class="btn">Reservar Cita</a>
+                    <!-- Comillas corregidas aquí -->
+                    <a href="https://wa.me/59178410535" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Consultar por WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80" alt="Consulta dental">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios Destacados -->
+    <section class="featured-services">
+        <div class="container">
+            <h2 class="section-title">Nuestros Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Limpieza Dental</h3>
+                    <p>Mantenimiento profesional para una sonrisa saludable</p>
+                    <a href="tratamientos.html#limpieza" class="btn-service">Ver más</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-teeth"></i>
+                    </div>
+                    <h3>Blanqueamiento</h3>
+                    <p>Recupera el blanco natural de tus dientes</p>
+                    <a href="tratamientos.html#blanqueamiento" class="btn-service">Ver más</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3>Ortodoncia</h3>
+                    <p>Corrige la posición de tus dientes</p>
+                    <a href="tratamientos.html#ortodoncia" class="btn-service">Ver más</a>
+                </div>
+            </div>
+            <div class="services-cta">
+                <a href="tratamientos.html" class="btn">Ver Todos los Tratamientos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Nosotros -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre Nuestra Clínica</h2>
+                    <p>En Mi Dentista nos dedicamos a proporcionar atención dental de la más alta calidad. Nuestro equipo de profesionales altamente capacitados utiliza tecnología de vanguardia para garantizar los mejores resultados.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-user-md"></i>
+                            <h4>Profesionales Certificados</h4>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Ambiente Seguro</h4>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-clock"></i>
+                            <h4>Horarios Flexibles</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://www.clinicadentaldrorts.com/wp-content/uploads/2017/06/e2-1024x522.jpg" alt="Consultorio dental">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-tooth"></i>
+                        <h3>Mi dentista</h3>
+                    </div>
+                    <p>Tu salud dental es nuestra prioridad. Ofrecemos tratamientos de calidad con los más altos estándares profesionales.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Ñuflo de Chavez #114, Satelite norte</p>
+                    <p><i class="fas fa-phone"></i> +591 78410535</p>
+                    <p><i class="fas fa-envelope"></i> info@MiDentista.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="tratamientos.html">Tratamientos</a></li>
+                        <li><a href="precios.html">Precios</a></li>
+                        <li><a href="reserva.html">Reserva Cita</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/midentista114?locale=es_LA"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/mi_dentista_clinica.dental/"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Clínica Mi Dentista. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/59178410535" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
